@@ -87,7 +87,10 @@ export default function DetailPelamar() {
           />
           {data.pernah_bekerja && (
             <>
-              <Row label="Perusahaan Terakhir" value={data.perusahaan_terakhir}/>
+              <Row
+                label="Perusahaan Terakhir"
+                value={data.perusahaan_terakhir}
+              />
               <Row label="Jabatan" value={data.jabatan} />
               <Row label="Lama Bekerja" value={data.lama_bekerja} />
               <Row label="Alasan Berhenti" value={data.alasan_berhenti} />
