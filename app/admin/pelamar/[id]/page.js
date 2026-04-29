@@ -81,13 +81,13 @@ export default function DetailPelamar() {
       title: "Pengalaman Kerja",
       content: (
         <>
-          <Row label="Pernah Bekerja" value={data.pernah_bekerja} />
-          {data.pernah_bekerja === "Yes" && (
+          <Row
+            label="Pernah Bekerja"
+            value={data.pernah_bekerja ? "Ya" : "Tidak"}
+          />
+          {data.pernah_bekerja && (
             <>
-              <Row
-                label="Perusahaan Terakhir"
-                value={data.perusahaan_terakhir}
-              />
+              <Row label="Perusahaan Terakhir" value={data.perusahaan_terakhir}/>
               <Row label="Jabatan" value={data.jabatan} />
               <Row label="Lama Bekerja" value={data.lama_bekerja} />
               <Row label="Alasan Berhenti" value={data.alasan_berhenti} />
@@ -162,7 +162,7 @@ export default function DetailPelamar() {
               <p key={doc.label}>
                 <strong>{doc.label}:</strong> Tidak ada
               </p>
-            )
+            ),
           )}
         </>
       ),
