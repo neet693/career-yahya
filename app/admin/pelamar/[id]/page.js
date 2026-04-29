@@ -98,9 +98,10 @@ export default function DetailPelamar() {
           )}
           <Row
             label="Pernah di Instansi Kristen"
-            value={data.pernah_di_yahya}
+            value={data.pernah_di_yahya ? "Ya" : "Tidak"}
           />
-          {data.pernah_di_yahya === "Yes" && (
+
+          {data.pernah_di_yahya && (
             <Row label="Pengalaman Yahya" value={data.pengalaman_yahya} />
           )}
         </>
